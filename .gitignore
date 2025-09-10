@@ -1,0 +1,6 @@
+/bin/
+/dist/
+*.tar.gz
+*.tmp
+*.bak
+.DS_StoreÍ
